@@ -1,0 +1,142 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Arial', sans-serif;
+}
+
+body {
+    background-color: #f9f7f2;
+}
+
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 40px 20px;
+}
+
+.hero {
+    height: 400px;
+    background-image: url('a90e60c0f63b6eb12e37b1db209a7028f01ae037.png');
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+}
+
+.hero h1 {
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+.gallery {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+}
+
+.gallery-item {
+    width: 250px;
+    height: 180px;
+    background-color: #ddd;
+    border-radius: 10px;
+    position: relative;
+    overflow: hidden;
+    background-size: cover;
+    background-position: center;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.item-1 { background-image: url('d53e7e84ef400472206f678c2078826954141459.jpg'); }
+.item-2 { background-image: url('1d07792a6205ebbe5cebd709b5e536398ef34f33.jpg'); }
+.item-3 { background-image: url('21bd4b7e82c5bc3a73e90a8379a61ef05dde6919.png'); }
+.item-4 { background-image: url('36b057a75e7e1f3bc9d3fb6dc45544c5c1748f67.png'); }
+.item-5 { background-image: url('445baaeb3b0eb42b0599553bd3e9f66ec23208ff.jpg'); }
+.item-6 { background-image: url('da02bbcd84f0639cb63acf943a7146088750e38c.jpg'); }
+.item-7 { background-image: url('445baaeb3b0eb42b0599553bd3e9f66ec23208ff.jpg'); }
+
+.overlay {
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    padding: 10px;
+    background: linear-gradient(transparent, rgba(0,0,0,0.8));
+    color: white;
+    text-align: center;
+}
+
+.overlay h3 {
+    font-size: 14px;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+.overlay p {
+    font-size: 11px;
+}
+
+.reservation {
+    background-color: #990000;
+    color: white;
+    text-align: center;
+    padding: 50px 0;
+}
+
+.reservation h2 {
+    margin-bottom: 10px;
+    font-weight: bold;
+}
+
+.subtitle {
+    font-size: 13px;
+    margin-bottom: 30px;
+    opacity: 0.9;
+}
+
+.res-form {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.res-form input, .res-form select {
+    flex: 1 1 250px;
+    padding: 12px;
+    border-radius: 5px;
+    border: none;
+}
+
+.btn-container {
+    width: 100%;
+    margin-top: 15px;
+}
+
+.res-form button {
+    background-color: white;
+    color: #990000;
+    border: none;
+    padding: 12px 30px;
+    border-radius: 20px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.res-form button:hover {
+    background-color: yellow;
+    color: black;
+}
+
+.footer {
+    background-color: #1a1a1a;
+    color: #666;
+    text-align: center;
+    padding: 15px;
+    font-size: 12px;
+}
